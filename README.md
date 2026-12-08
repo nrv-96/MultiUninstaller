@@ -1,8 +1,17 @@
 # MultiUninstaller
 
+[![build](https://github.com/nrv-96/MultiUninstaller/actions/workflows/build.yml/badge.svg)](https://github.com/nrv-96/MultiUninstaller/actions/workflows/build.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A small **Windows-only** utility (C# WinForms) that uninstalls **many installed programs in one go** — silently, one at a time — and then helps you **clean up the data they leave behind** (AppData, ProgramData, Start Menu, install folders, registry).
 
 > **Platform:** Windows 10 / 11 (x64) only. It uses the Windows registry, `msiexec`, DWM title bars and the Recycle Bin; it will not run on macOS or Linux.
+
+## Screenshots
+
+![Main window — batch selection and activity log](docs/screenshot-main.png)
+
+![Leftover cleanup — review before deleting](docs/screenshot-cleanup.png)
 
 ---
 
@@ -97,6 +106,19 @@ A small **Windows-only** utility (C# WinForms) that uninstalls **many installed 
 - Prebuilt single-file, self-contained EXE in the `publish` folder: `MultiUninstaller.exe` (~102 MB). **No .NET installation required** on the target machine.
 - .NET 10 SDK (or later) only if you want to build from source.
 
+## Download
+
+- **Repository:** <https://github.com/nrv-96/MultiUninstaller>
+- **Ready-to-run build:** open the latest green **build** run in the
+  [Actions tab](https://github.com/nrv-96/MultiUninstaller/actions/workflows/build.yml) and download the
+  `MultiUninstaller-win-x64` artifact (self-contained single EXE).
+- Or build it yourself (see below).
+
+```powershell
+git clone https://github.com/nrv-96/MultiUninstaller.git
+cd MultiUninstaller
+```
+
 ---
 
 ## Usage
@@ -167,3 +189,9 @@ The result is a single self-contained `MultiUninstaller.exe` in `publish\`.
 | `Theme.cs` | Dark/light palettes, control-tree theming, settings persistence, dark title bar |
 | `Log.cs` | Session log file + UI log stream |
 | `app.manifest` | `requireAdministrator` elevation and Windows compatibility |
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 nrv-96
