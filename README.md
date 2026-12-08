@@ -108,10 +108,10 @@ A small **Windows-only** utility (C# WinForms) that uninstalls **many installed 
 
 ## Download
 
-- **Repository:** <https://github.com/nrv-96/MultiUninstaller>
-- **Ready-to-run build:** open the latest green **build** run in the
-  [Actions tab](https://github.com/nrv-96/MultiUninstaller/actions/workflows/build.yml) and download the
-  `MultiUninstaller-win-x64` artifact (self-contained single EXE).
+- **Latest release (recommended):** <https://github.com/nrv-96/MultiUninstaller/releases/latest> —
+  download `MultiUninstaller.exe` and run it (accept the UAC prompt). Self-contained, no .NET needed.
+- **CI build artifacts:** every push to `main` builds the app; grab `MultiUninstaller-win-x64` from the
+  latest green run in the [Actions tab](https://github.com/nrv-96/MultiUninstaller/actions/workflows/build.yml).
 - Or build it yourself (see below).
 
 ```powershell
